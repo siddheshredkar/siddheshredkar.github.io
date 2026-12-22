@@ -208,6 +208,23 @@
     .visit { display: inline-flex; margin-top: 22px; padding: 10px 16px; border-radius: 12px; background: var(--text); color: #fff; font-weight: 700; font-size: 14px; transition: transform .2s; }
     .visit:hover { transform: translateY(-2px); }
 
+    .appicon { width: 52px; height: 52px; border-radius: 13px; border: 1px solid var(--line); display: block; object-fit: cover; }
+    .appicon.sm { width: 30px; height: 30px; border-radius: 8px; }
+    .tile-head { display: flex; align-items: center; gap: 14px; }
+    .tile-head .icons { display: flex; }
+    .tile-head .icons .appicon + .appicon { margin-left: -12px; box-shadow: -3px 0 0 var(--card); }
+    .shipped { display: flex; align-items: center; gap: 18px; margin-top: 56px; flex-wrap: wrap; }
+    .shipped .lbl { font-size: 12px; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); }
+    .shipped .logos { display: flex; gap: 12px; flex-wrap: wrap; }
+    .shipped a { transition: transform .3s cubic-bezier(.2,.8,.2,1); }
+    .shipped a:hover { transform: translateY(-6px) rotate(-6deg) scale(1.08); }
+    .shipped .appicon { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 8px 20px -10px rgba(0,0,0,.35); }
+    .tl-row .co { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
+    .onda-logo { position: absolute; top: 30px; left: 30px; width: 150px; }
+    .art-uff { background: #fdf7ef !important; }
+    .uff-logo { width: 78%; max-width: 380px; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
+    .proj:hover .uff-logo { transform: rotate(-4deg) scale(1.05); }
+
     /* Onda art */
     .art-onda { background: linear-gradient(160deg, #f6e7d8 0%, #f2c9b4 55%, #8ccfc4 100%); }
     .onda-word { position: absolute; top: 28px; left: 30px; font-family: "Syne", sans-serif; font-weight: 800; font-size: 44px; color: #3b2219; letter-spacing: -.04em; line-height: .9; }
@@ -321,7 +338,7 @@
       .sticker { width: 76px; height: 76px; font-size: 10px; }
       .terminal pre { font-size: 12px; min-height: 400px; padding: 16px; }
       .tl-row { grid-template-columns: 1fr; }
-      .tl-row .co { text-align: left; }
+      .tl-row .co { text-align: left; justify-content: flex-start; }
       .glow { display: none; }
     }
     @media (prefers-reduced-motion: reduce) {
@@ -371,8 +388,19 @@
         <div class="hs"><b>#<span data-count="7">7</span></b><span>Agentic AI Hackathon</span></div>
       </div>
     </div>
+    <div class="shipped">
+      <span class="lbl mono">Shipped apps for</span>
+      <div class="logos">
+        <a href="https://apps.apple.com/in/app/upstox-demat-stock-mf-ipo/id1584953620" target="_blank" rel="noopener" title="Upstox"><img class="appicon" src="assets/logos/upstox.jpg" alt="Upstox logo" loading="lazy"></a>
+        <a href="https://apps.apple.com/us/app/rivet-dating-and-matchmaking/id6756558210" target="_blank" rel="noopener" title="Rivet"><img class="appicon" src="assets/logos/rivet.jpg" alt="Rivet logo" loading="lazy"></a>
+        <a href="https://apps.apple.com/in/app/jiotv-live-tv-ott-catch-up/id1060965205" target="_blank" rel="noopener" title="JioTV"><img class="appicon" src="assets/logos/jiotv.jpg" alt="JioTV logo" loading="lazy"></a>
+        <a href="https://apps.apple.com/in/app/jiohotstar/id934459219" target="_blank" rel="noopener" title="JioHotstar"><img class="appicon" src="assets/logos/jiohotstar.jpg" alt="JioHotstar logo" loading="lazy"></a>
+        <a href="https://apps.apple.com/us/app/paytm-secure-upi-payments/id473941634" target="_blank" rel="noopener" title="Paytm"><img class="appicon" src="assets/logos/paytm.jpg" alt="Paytm logo" loading="lazy"></a>
+        <a href="https://apps.apple.com/in/app/truemeds-medicine-health/id6742731113" target="_blank" rel="noopener" title="TrueMeds"><img class="appicon" src="assets/logos/truemeds.jpg" alt="TrueMeds logo" loading="lazy"></a>
+      </div>
+    </div>
   </div>
-  <div class="scroll-hint mono">SCROLL ↓</div>
+  
 </header>
 
 <div class="marquee" aria-hidden="true">
@@ -412,7 +440,7 @@
     </div>
     <div class="bento">
       <article class="tile t-rivet span-4 reveal">
-        <div class="co mono">MeantToBe · Staff Engineer</div>
+        <div class="tile-head"><img class="appicon" src="assets/logos/rivet.jpg" alt="Rivet logo" loading="lazy"><div class="co mono">MeantToBe · Staff Engineer</div></div>
         <div class="rivet-flex">
           <div>
             <h3>Rivet: a dating app for real love</h3>
@@ -425,13 +453,13 @@
         <div class="chips"><span class="chip">SwiftUI</span><span class="chip">LiveKit voice + chat</span><span class="chip">Yoti ID verification</span><span class="chip">MVVM-C</span><span class="chip">Clean Architecture</span><span class="chip">Built with Claude</span></div>
       </article>
       <article class="tile t-mini span-2 reveal">
-        <div class="co mono">Upstox · Backend</div>
+        <div class="tile-head"><img class="appicon" src="assets/logos/upstox.jpg" alt="Upstox logo" loading="lazy"><div class="co mono">Upstox · Backend</div></div>
         <h3>Rust APIs</h3>
         <p>I work across the stack, writing backend services in Rust alongside the mobile apps.</p>
         <div class="chips"><span class="chip">Rust</span><span class="chip">REST</span><span class="chip">Low latency</span></div>
       </article>
       <article class="tile t-upstox span-3 reveal">
-        <div class="co mono">Upstox · Senior Engineer</div>
+        <div class="tile-head"><img class="appicon" src="assets/logos/upstox.jpg" alt="Upstox logo" loading="lazy"><div class="co mono">Upstox · Senior Engineer</div></div>
         <h3>US Stocks &amp; modular architecture</h3>
         <ul>
           <li>Shipped US stock market features: P&amp;L, Build Up, price alerts and trading flows</li>
@@ -443,14 +471,14 @@
         <a class="visit mono" href="https://apps.apple.com/in/app/upstox-demat-stock-mf-ipo/id1584953620" target="_blank" rel="noopener">App Store ↗</a>
       </article>
       <article class="tile span-3 reveal">
-        <div class="co mono">Jio Platforms · Senior Engineer III</div>
+        <div class="tile-head"><div class="icons"><img class="appicon" src="assets/logos/jiotv.jpg" alt="JioTV logo" loading="lazy"><img class="appicon" src="assets/logos/jiohotstar.jpg" alt="JioHotstar logo" loading="lazy"></div><div class="co mono">Jio Platforms · Senior Engineer III</div></div>
         <h3>Ads &amp; Video SDK for JioTV and JioHotstar</h3>
         <p>A reusable iOS and tvOS SDK with HLS playback on AVPlayer and VAST/VMAP ad workflows. I tuned startup latency and stability for millions of viewers.</p>
         <div class="chips"><span class="chip">AVFoundation</span><span class="chip">HLS</span><span class="chip">tvOS</span><span class="chip">VAST / VMAP</span></div>
       </article>
       <article class="tile span-6 reveal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;align-items:center">
         <div>
-          <div class="co mono">Paytm · Senior Engineer II</div>
+          <div class="tile-head"><img class="appicon" src="assets/logos/paytm.jpg" alt="Paytm logo" loading="lazy"><div class="co mono">Paytm · Senior Engineer II</div></div>
           <h3 style="margin-bottom:0">High-volume payments</h3>
         </div>
         <div><div class="big-num" style="font-size:72px;color:var(--lime)">40%</div><p>faster transaction search with dynamic filtering</p></div>
@@ -473,7 +501,7 @@
     <div class="projects">
       <article class="proj reveal">
         <div class="art art-onda">
-          <div class="onda-word">onda<small>GELATO &amp; COFFEE</small></div>
+          <img class="onda-logo" src="assets/logos/onda-wordmark.png" alt="Onda Gelato &amp; Coffee logo">
           <svg class="onda-waves" viewBox="0 0 600 120" preserveAspectRatio="none"><path d="M0 60 Q75 20 150 60 T300 60 T450 60 T600 60 V120 H0Z" fill="#5fb3a6" opacity=".55"/><path d="M0 80 Q75 45 150 80 T300 80 T450 80 T600 80 V120 H0Z" fill="#3b2219" opacity=".85"/></svg>
           <div class="dash">
             <div class="dh"><span>Today's sales</span><span>● Live</span></div>
@@ -491,9 +519,7 @@
       </article>
       <article class="proj reveal">
         <div class="art art-uff">
-          <div class="sticker">FRESH<br>&amp; HOT<br>✦</div>
-          <div class="waffle"><div class="drip"></div></div>
-          <div class="uff-word">uff!<span>waffle</span></div>
+          <img class="uff-logo" src="assets/logos/uffwaffle.webp" alt="Uff Waffle logo">
         </div>
         <div class="info">
           <h3>Uff Waffle</h3>
@@ -532,12 +558,12 @@
       <h2 class="title display">The road <em>so far</em>.</h2>
     </div>
     <div class="tl">
-      <div class="tl-row reveal"><div class="when mono">FEB 2026 — NOW</div><div><h3>Senior Software Engineer</h3><p>US stocks, modular architecture, Rust APIs and Compose Multiplatform.</p></div><div class="co">Upstox</div></div>
-      <div class="tl-row reveal"><div class="when mono">SEP 2025 — FEB 2026</div><div><h3>Staff Software Engineer, iOS</h3><p>Built Rivet from scratch with AI; live in the US within 3 months.</p></div><div class="co">MeantToBe</div></div>
-      <div class="tl-row reveal"><div class="when mono">APR 2024 — AUG 2025</div><div><h3>Senior Software Engineer III</h3><p>Unified Ads &amp; Video SDK for JioTV and JioHotstar on iOS and tvOS; moved Storyboards to programmatic UI.</p></div><div class="co">Jio Platforms</div></div>
-      <div class="tl-row reveal"><div class="when mono">AUG 2021 — APR 2024</div><div><h3>Senior Software Engineer II</h3><p>Fintech at scale: Split Payments and real-time transactions.</p></div><div class="co">Paytm</div></div>
+      <div class="tl-row reveal"><div class="when mono">FEB 2026 — NOW</div><div><h3>Senior Software Engineer</h3><p>US stocks, modular architecture, Rust APIs and Compose Multiplatform.</p></div><div class="co"><img class="appicon sm" src="assets/logos/upstox.jpg" alt="Upstox logo" loading="lazy">Upstox</div></div>
+      <div class="tl-row reveal"><div class="when mono">SEP 2025 — FEB 2026</div><div><h3>Staff Software Engineer, iOS</h3><p>Built Rivet from scratch with AI; live in the US within 3 months.</p></div><div class="co"><img class="appicon sm" src="assets/logos/rivet.jpg" alt="Rivet logo" loading="lazy">MeantToBe</div></div>
+      <div class="tl-row reveal"><div class="when mono">APR 2024 — AUG 2025</div><div><h3>Senior Software Engineer III</h3><p>Unified Ads &amp; Video SDK for JioTV and JioHotstar on iOS and tvOS; moved Storyboards to programmatic UI.</p></div><div class="co"><img class="appicon sm" src="assets/logos/jiotv.jpg" alt="JioTV logo" loading="lazy">Jio Platforms</div></div>
+      <div class="tl-row reveal"><div class="when mono">AUG 2021 — APR 2024</div><div><h3>Senior Software Engineer II</h3><p>Fintech at scale: Split Payments and real-time transactions.</p></div><div class="co"><img class="appicon sm" src="assets/logos/paytm.jpg" alt="Paytm logo" loading="lazy">Paytm</div></div>
       <div class="tl-row reveal"><div class="when mono">APR 2021 — AUG 2021</div><div><h3>Software Engineer</h3><p>Apple Pay and Wallet, security hardening and refactoring.</p></div><div class="co">Nium</div></div>
-      <div class="tl-row reveal"><div class="when mono">2019 — 2021</div><div><h3>iOS Developer</h3><p>Healthcare and fitness apps, plus the <a href="https://www.truemeds.in/" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">TrueMeds ↗</a> medicine delivery app (<a href="https://apps.apple.com/in/app/truemeds-medicine-health/id6742731113" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">App Store ↗</a>).</p></div><div class="co">Cinta · Simpli5</div></div>
+      <div class="tl-row reveal"><div class="when mono">2019 — 2021</div><div><h3>iOS Developer</h3><p>Healthcare and fitness apps, plus the <a href="https://www.truemeds.in/" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">TrueMeds ↗</a> medicine delivery app (<a href="https://apps.apple.com/in/app/truemeds-medicine-health/id6742731113" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">App Store ↗</a>).</p></div><div class="co"><img class="appicon sm" src="assets/logos/truemeds.jpg" alt="TrueMeds logo" loading="lazy">Cinta · Simpli5</div></div>
       <div class="tl-row reveal"><div class="when mono">2017 — 2019</div><div><h3>Analyst, then Software Development Intern</h3><p>Here Solutions, Peppermint and Fyntune. B.E. in Electronics &amp; Telecommunication, Mumbai University (2016).</p></div><div class="co">Early days</div></div>
     </div>
 
