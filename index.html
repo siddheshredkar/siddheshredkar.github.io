@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Siddhesh Redkar — Senior iOS Engineer</title>
+  <meta name="description" content="Siddhesh Redkar — Senior iOS Engineer in Mumbai with 7+ years building fintech, streaming and real-time apps in Swift, SwiftUI and UIKit. Available for freelance and full-time roles.">
+  <meta property="og:title" content="Siddhesh Redkar — Senior iOS Engineer">
+  <meta property="og:description" content="7+ years building fintech, streaming and real-time iOS apps for Upstox, JioHotstar, Paytm and more.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://siddheshredkar.github.io/">
+  <meta property="og:image" content="https://avatars.githubusercontent.com/u/40867508?v=4">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='22' fill='%23ff6a3d'/><text x='50' y='68' font-size='52' font-family='Helvetica,Arial' font-weight='700' text-anchor='middle' fill='white'>SR</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #fbfaf8;
+      --surface: #ffffff;
+      --text: #16161a;
+      --muted: #5d5d66;
+      --line: #e7e4df;
+      --accent: #e8542a;
+      --accent-soft: #fdebe4;
+      --chip: #f2f0ec;
+      --shadow: 0 1px 2px rgba(0,0,0,.04), 0 8px 24px rgba(0,0,0,.05);
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #0e0e11;
+        --surface: #17171b;
+        --text: #f1f0ed;
+        --muted: #a2a1a8;
+        --line: #2a2a30;
+        --accent: #ff7a50;
+        --accent-soft: #2c1a14;
+        --chip: #212126;
+        --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.3);
+      }
+    }
+    :root[data-theme="dark"] {
+      --bg: #0e0e11;
+      --surface: #17171b;
+      --text: #f1f0ed;
+      --muted: #a2a1a8;
+      --line: #2a2a30;
+      --accent: #ff7a50;
+      --accent-soft: #2c1a14;
+      --chip: #212126;
+      --shadow: 0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.3);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+    a { color: inherit; }
+    .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+    .mono { font-family: "JetBrains Mono", ui-monospace, monospace; }
+
+    /* Nav */
+    nav {
+      position: sticky; top: 0; z-index: 10;
+      background: color-mix(in srgb, var(--bg) 85%, transparent);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid var(--line);
+    }
+    nav .wrap { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+    .logo { font-weight: 800; text-decoration: none; letter-spacing: -.02em; font-size: 18px; }
+    .logo span { color: var(--accent); }
+    .nav-links { display: flex; gap: 28px; align-items: center; }
+    .nav-links a { text-decoration: none; color: var(--muted); font-size: 14px; font-weight: 500; }
+    .nav-links a:hover { color: var(--text); }
+    .theme-btn {
+      background: none; border: 1px solid var(--line); color: var(--text);
+      width: 36px; height: 36px; border-radius: 10px; cursor: pointer; font-size: 16px;
+    }
+
+    /* Hero */
+    .hero { padding: 96px 0 80px; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 8px;
+      background: var(--accent-soft); color: var(--accent);
+      padding: 6px 14px; border-radius: 999px; font-size: 13px; font-weight: 600;
+    }
+    .badge .dot { width: 8px; height: 8px; border-radius: 50%; background: #22c55e; box-shadow: 0 0 0 3px rgba(34,197,94,.2); }
+    .hero h1 {
+      font-size: clamp(40px, 7vw, 72px); line-height: 1.05; letter-spacing: -.035em;
+      font-weight: 800; margin: 24px 0 20px; max-width: 14ch;
+    }
+    .hero h1 em { font-style: normal; color: var(--accent); }
+    .hero p.lead { font-size: clamp(17px, 2vw, 20px); color: var(--muted); max-width: 60ch; }
+    .cta { display: flex; gap: 12px; margin-top: 36px; flex-wrap: wrap; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 8px;
+      padding: 13px 22px; border-radius: 12px; font-weight: 600; font-size: 15px;
+      text-decoration: none; transition: transform .15s ease, background .15s ease;
+    }
+    .btn:hover { transform: translateY(-1px); }
+    .btn-primary { background: var(--accent); color: #fff; }
+    .btn-ghost { border: 1px solid var(--line); background: var(--surface); }
+    .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-top: 72px; }
+    .stat { border-top: 2px solid var(--text); padding-top: 14px; }
+    .stat b { display: block; font-size: 32px; letter-spacing: -.03em; font-weight: 800; }
+    .stat span { color: var(--muted); font-size: 14px; }
+
+    /* Sections */
+    section { padding: 80px 0; border-top: 1px solid var(--line); }
+    .section-head { display: flex; align-items: baseline; gap: 16px; margin-bottom: 40px; }
+    .section-head .num { color: var(--accent); font-size: 14px; }
+    .section-head h2 { font-size: clamp(28px, 4vw, 40px); letter-spacing: -.03em; font-weight: 800; }
+
+    /* Services */
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .card {
+      background: var(--surface); border: 1px solid var(--line); border-radius: 18px;
+      padding: 28px; box-shadow: var(--shadow);
+    }
+    .card .icon {
+      width: 44px; height: 44px; border-radius: 12px; background: var(--accent-soft); color: var(--accent);
+      display: grid; place-items: center; font-size: 22px; margin-bottom: 18px;
+    }
+    .card h3 { font-size: 18px; letter-spacing: -.01em; margin-bottom: 8px; }
+    .card p { color: var(--muted); font-size: 15px; }
+
+    /* Featured work */
+    .work { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
+    .work .card { display: flex; flex-direction: column; }
+    .work .tag { font-size: 12px; color: var(--accent); font-weight: 600; text-transform: uppercase; letter-spacing: .06em; margin-bottom: 10px; }
+    .work h3 { font-size: 22px; margin-bottom: 10px; }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: auto; padding-top: 20px; }
+    .chip { background: var(--chip); padding: 4px 10px; border-radius: 8px; font-size: 12.5px; color: var(--muted); }
+
+    /* Experience */
+    .timeline { display: flex; flex-direction: column; }
+    .job { display: grid; grid-template-columns: 200px 1fr; gap: 32px; padding: 28px 0; border-bottom: 1px solid var(--line); }
+    .job:last-child { border-bottom: none; }
+    .job .when { color: var(--muted); font-size: 14px; }
+    .job h3 { font-size: 19px; letter-spacing: -.01em; }
+    .job h3 span { color: var(--accent); }
+    .job ul { margin-top: 10px; padding-left: 18px; color: var(--muted); font-size: 15px; }
+    .job li { margin-bottom: 4px; }
+
+    /* Skills */
+    .skills { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+    .skills h4 { font-size: 13px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 14px; }
+
+    /* Open source */
+    .repos { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .repo { text-decoration: none; transition: border-color .15s ease, transform .15s ease; }
+    .repo:hover { border-color: var(--accent); transform: translateY(-2px); }
+    .repo h3 { font-size: 16px; display: flex; justify-content: space-between; }
+    .repo h3::after { content: "↗"; color: var(--muted); }
+
+    /* Contact */
+    .contact {
+      background: var(--text); color: var(--bg); border-radius: 28px; padding: 64px 48px; text-align: center;
+    }
+    .contact h2 { font-size: clamp(32px, 5vw, 52px); letter-spacing: -.035em; font-weight: 800; line-height: 1.1; }
+    .contact p { opacity: .7; margin: 16px auto 32px; max-width: 50ch; font-size: 17px; }
+    .contact .btn-ghost { background: transparent; border-color: color-mix(in srgb, var(--bg) 30%, transparent); color: var(--bg); }
+    .contact .cta { justify-content: center; }
+
+    footer { padding: 40px 0; color: var(--muted); font-size: 14px; }
+    footer .wrap { display: flex; justify-content: space-between; flex-wrap: wrap; gap: 12px; }
+    footer a { text-decoration: none; }
+    footer a:hover { color: var(--text); }
+
+    /* Responsive */
+    @media (max-width: 860px) {
+      .grid-3, .skills, .repos { grid-template-columns: 1fr 1fr; }
+      .work { grid-template-columns: 1fr; }
+      .stats { grid-template-columns: 1fr 1fr; gap: 24px; }
+      .job { grid-template-columns: 1fr; gap: 6px; }
+    }
+    @media (max-width: 600px) {
+      .wrap { padding: 0 16px; }
+      .nav-links a { display: none; }
+      .grid-3, .skills, .repos { grid-template-columns: 1fr; }
+      .hero { padding: 64px 0 56px; }
+      section { padding: 56px 0; }
+      .contact { padding: 48px 24px; border-radius: 20px; }
+    }
+  </style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a href="#" class="logo">siddhesh<span>.</span></a>
+    <div class="nav-links">
+      <a href="#services">Services</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+      <button class="theme-btn" id="themeBtn" aria-label="Toggle theme">◐</button>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge"><span class="dot"></span>Open to freelance &amp; full-time roles</span>
+    <h1>I build iOS apps people <em>rely on.</em></h1>
+    <p class="lead">I'm Siddhesh, a Senior iOS Engineer in Mumbai. For 7+ years I've shipped fintech, video streaming and real-time apps used by millions, at Upstox, JioHotstar, Paytm and more.</p>
+    <div class="cta">
+      <a class="btn btn-primary" href="mailto:siddheshredkar104@gmail.com?subject=Project%20enquiry">Hire me →</a>
+      <a class="btn btn-ghost" href="#work">See my work</a>
+      <a class="btn btn-ghost" href="https://github.com/siddheshredkar" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <div class="stats">
+      <div class="stat"><b>7+</b><span>years in iOS</span></div>
+      <div class="stat"><b>8</b><span>companies shipped for</span></div>
+      <div class="stat"><b>40%</b><span>faster transaction search</span></div>
+      <div class="stat"><b>#7</b><span>Agentic AI Hackathon</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="services">
+  <div class="wrap">
+    <div class="section-head"><span class="num mono">01</span><h2>What I can do for you</h2></div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="icon">⌘</div>
+        <h3>iOS App Development</h3>
+        <p>Native apps in Swift, SwiftUI and UIKit, from idea to App Store launch.</p>
+      </div>
+      <div class="card">
+        <div class="icon">▶</div>
+        <h3>Video &amp; Streaming</h3>
+        <p>HLS playback, AVFoundation players, live streaming and VAST/VMAP ad integration for iOS and tvOS.</p>
+      </div>
+      <div class="card">
+        <div class="icon">₹</div>
+        <h3>Fintech &amp; Payments</h3>
+        <p>Trading flows, real-time price alerts, Apple Pay, Wallet and secure high-volume transactions.</p>
+      </div>
+      <div class="card">
+        <div class="icon">⚡</div>
+        <h3>Real-time Features</h3>
+        <p>Voice and chat with LiveKit, WebSockets, push notifications and event-driven updates.</p>
+      </div>
+      <div class="card">
+        <div class="icon">◇</div>
+        <h3>Architecture &amp; Refactoring</h3>
+        <p>Clean, testable codebases with MVVM-C, dependency injection and Clean Architecture.</p>
+      </div>
+      <div class="card">
+        <div class="icon">✓</div>
+        <h3>Code Review &amp; Mentoring</h3>
+        <p>Raising the bar for teams through reviews, release management and mentoring.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="work">
+  <div class="wrap">
+    <div class="section-head"><span class="num mono">02</span><h2>Featured work</h2></div>
+    <div class="work">
+      <article class="card">
+        <div class="tag">Upstox · Fintech</div>
+        <h3>US Stocks Trading</h3>
+        <p>US stock market features for one of India's largest brokers: P&amp;L tracking, real-time price alerts, notifications and deep-linked trading journeys built for low latency.</p>
+        <div class="chips"><span class="chip">Swift</span><span class="chip">Real-time data</span><span class="chip">Deep linking</span><span class="chip">Push</span></div>
+      </article>
+      <article class="card">
+        <div class="tag">MeantToBe · US App Store</div>
+        <h3>Rivet — Dating App for Real Love</h3>
+        <p>Built and launched from scratch for the US market, with real-time voice and chat over LiveKit, identity verification with Yoti, and a scalable Clean Architecture codebase.</p>
+        <div class="chips"><span class="chip">SwiftUI</span><span class="chip">LiveKit</span><span class="chip">Yoti SDK</span><span class="chip">MVVM-C</span></div>
+      </article>
+      <article class="card">
+        <div class="tag">Jio Platforms · Streaming</div>
+        <h3>Ads &amp; Video SDK for JioTV / JioHotstar</h3>
+        <p>A reusable SDK for iOS and tvOS with an AVPlayer-based HLS playback engine and VAST/VMAP ad workflows. I tuned startup latency and stability for millions of viewers.</p>
+        <div class="chips"><span class="chip">AVFoundation</span><span class="chip">HLS</span><span class="chip">tvOS</span><span class="chip">VAST/VMAP</span></div>
+      </article>
+      <article class="card">
+        <div class="tag">Paytm · Payments</div>
+        <h3>Split Payments &amp; Transaction History</h3>
+        <p>Chat-based split payments, event-driven real-time transaction updates, and dynamic filtering that made search 40% faster. Stability work cut support tickets by 30%.</p>
+        <div class="chips"><span class="chip">UIKit</span><span class="chip">REST</span><span class="chip">High volume</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="experience">
+  <div class="wrap">
+    <div class="section-head"><span class="num mono">03</span><h2>Experience</h2></div>
+    <div class="timeline">
+      <div class="job">
+        <div class="when mono">Feb 2026 — Now</div>
+        <div><h3>Senior Software Engineer, iOS · <span>Upstox</span></h3>
+          <ul><li>US stocks: P&amp;L, Build Up, price alerts and trading workflows.</li><li>Real-time alert and notification systems, plus deep linking.</li></ul></div>
+      </div>
+      <div class="job">
+        <div class="when mono">Sep 2025 — Feb 2026</div>
+        <div><h3>Staff Software Engineer, iOS · <span>MeantToBe</span></h3>
+          <ul><li>Launched Rivet on the US App Store; LiveKit voice and chat; Yoti verification.</li><li>Mentored an intern and a junior engineer and owned production releases.</li></ul></div>
+      </div>
+      <div class="job">
+        <div class="when mono">Apr 2024 — Aug 2025</div>
+        <div><h3>Senior Software Engineer III · <span>Jio Platforms</span></h3>
+          <ul><li>Ads &amp; Video SDK for iOS and tvOS powering JioTV and JioHotstar.</li><li>HLS playback, VAST/VMAP ads, and performance tuning.</li></ul></div>
+      </div>
+      <div class="job">
+        <div class="when mono">Aug 2021 — Apr 2024</div>
+        <div><h3>Senior Software Engineer II · <span>Paytm</span></h3>
+          <ul><li>High-volume fintech features, Split Payment and event-driven APIs.</li><li>40% faster transaction search and 30% fewer support issues.</li></ul></div>
+      </div>
+      <div class="job">
+        <div class="when mono">Apr 2021 — Aug 2021</div>
+        <div><h3>Software Engineer · <span>Nium</span></h3>
+          <ul><li>Apple Pay and Wallet integration, anti-screenshot protection, architecture refactor.</li></ul></div>
+      </div>
+      <div class="job">
+        <div class="when mono">2019 — 2021</div>
+        <div><h3>iOS Developer · <span>Cinta Medtech, Simpli5 Infotech</span></h3>
+          <ul><li>Healthcare and fitness apps with Bluetooth and OTP auth; the TrueMeds medicine delivery app.</li></ul></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="section-head"><span class="num mono">04</span><h2>Toolbox</h2></div>
+    <div class="skills">
+      <div class="card"><h4>Languages &amp; UI</h4><div class="chips" style="padding-top:0"><span class="chip">Swift</span><span class="chip">SwiftUI</span><span class="chip">UIKit</span><span class="chip">Objective-C</span><span class="chip">Combine</span></div></div>
+      <div class="card"><h4>Media</h4><div class="chips" style="padding-top:0"><span class="chip">AVFoundation</span><span class="chip">AVPlayer</span><span class="chip">AVKit</span><span class="chip">HLS</span><span class="chip">VAST / VMAP</span><span class="chip">LiveKit</span></div></div>
+      <div class="card"><h4>Architecture</h4><div class="chips" style="padding-top:0"><span class="chip">MVVM-C</span><span class="chip">Clean Architecture</span><span class="chip">DI</span><span class="chip">Builder / Factory</span></div></div>
+      <div class="card"><h4>Concurrency</h4><div class="chips" style="padding-top:0"><span class="chip">async/await</span><span class="chip">GCD</span><span class="chip">OperationQueue</span></div></div>
+      <div class="card"><h4>Networking</h4><div class="chips" style="padding-top:0"><span class="chip">URLSession</span><span class="chip">REST</span><span class="chip">WebSocket</span></div></div>
+      <div class="card"><h4>Quality</h4><div class="chips" style="padding-top:0"><span class="chip">XCTest</span><span class="chip">Unit tests</span><span class="chip">UI tests</span></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="opensource">
+  <div class="wrap">
+    <div class="section-head"><span class="num mono">05</span><h2>Open source</h2></div>
+    <div class="repos">
+      <a class="card repo" href="https://github.com/siddheshredkar/HorizontalMeterPicker" target="_blank" rel="noopener"><h3>HorizontalMeterPicker</h3><p>A custom horizontal ruler-style value picker for iOS.</p></a>
+      <a class="card repo" href="https://github.com/siddheshredkar/SRVideoPlayer" target="_blank" rel="noopener"><h3>SRVideoPlayer</h3><p>An AVFoundation player with custom play/pause and mute controls.</p></a>
+      <a class="card repo" href="https://github.com/siddheshredkar/PortfolioMVVM" target="_blank" rel="noopener"><h3>PortfolioMVVM</h3><p>An example app showing a clean MVVM architecture in Swift.</p></a>
+      <a class="card repo" href="https://github.com/siddheshredkar/LifeEasyHomeKit" target="_blank" rel="noopener"><h3>LifeEasyHomeKit</h3><p>A smart home control experiment with Apple HomeKit.</p></a>
+      <a class="card repo" href="https://github.com/siddheshredkar/Covid19Worriors" target="_blank" rel="noopener"><h3>Covid19Worriors</h3><p>A casual 2D game built with SpriteKit.</p></a>
+      <a class="card repo" href="https://github.com/siddheshredkar/login-with-combine" target="_blank" rel="noopener"><h3>login-with-combine</h3><p>Reactive form validation using Apple's Combine.</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="contact" style="border-top:none">
+  <div class="wrap">
+    <div class="contact">
+      <h2>Have an app idea?<br>Let's build it.</h2>
+      <p>I'm available for freelance projects, consulting and full-time iOS roles. I usually reply within a day.</p>
+      <div class="cta">
+        <a class="btn btn-primary" href="mailto:siddheshredkar104@gmail.com?subject=Project%20enquiry">siddheshredkar104@gmail.com</a>
+        <a class="btn btn-ghost" href="https://github.com/siddheshredkar" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© <span id="yr">2026</span> Siddhesh Redkar · Mumbai, India</span>
+    <span><a href="https://github.com/siddheshredkar" target="_blank" rel="noopener">GitHub</a> · <a href="mailto:siddheshredkar104@gmail.com">Email</a></span>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  const root = document.documentElement, btn = document.getElementById('themeBtn');
+  try { const t = localStorage.getItem('theme'); if (t) root.dataset.theme = t; } catch (e) {}
+  btn.addEventListener('click', () => {
+    const dark = root.dataset.theme ? root.dataset.theme === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+    root.dataset.theme = dark ? 'light' : 'dark';
+    try { localStorage.setItem('theme', root.dataset.theme); } catch (e) {}
+  });
+</script>
+</body>
+</html>
