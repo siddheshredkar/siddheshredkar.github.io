@@ -98,7 +98,7 @@
     .status .pulse::after { content: ""; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid #16a34a; animation: ping 1.8s ease-out infinite; }
     @keyframes ping { from { transform: scale(.6); opacity: 1; } to { transform: scale(1.8); opacity: 0; } }
 
-    .hero h1 { font-size: clamp(48px, 10.5vw, 148px); line-height: .92; font-weight: 800; margin: 28px 0 28px; }
+    .hero h1 { font-size: clamp(48px, 9vw, 128px); line-height: .92; font-weight: 800; margin: 28px 0 28px; }
     .hero h1 .line { display: block; transition: transform .5s cubic-bezier(.2,.8,.2,1), letter-spacing .5s; }
     .hero h1 .line:hover { transform: skewX(-8deg) translateX(14px); }
     .hero h1 .outline { color: transparent; -webkit-text-stroke: 1.5px var(--text); }
@@ -180,7 +180,7 @@
     .tile li::before { content: "→"; position: absolute; left: 0; color: var(--lime); }
     .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 22px; }
     .chip { font-size: 12.5px; padding: 5px 11px; border-radius: 999px; border: 1px solid var(--line); color: var(--muted); background: var(--bg); }
-    .span-4 { grid-column: span 4; } .span-3 { grid-column: span 3; } .span-2 { grid-column: span 2; }
+    .span-6 { grid-column: span 6; } .span-4 { grid-column: span 4; } .span-3 { grid-column: span 3; } .span-2 { grid-column: span 2; }
 
     .t-rivet { background: radial-gradient(120% 120% at 100% 0%, rgba(255,77,0,.10), transparent 55%), var(--card); }
     .big-num { font-family: "Syne", sans-serif; font-size: clamp(80px, 11vw, 150px); line-height: .85; letter-spacing: -.05em; font-weight: 800; color: var(--orange); }
@@ -336,7 +336,7 @@
 
     /* Contact */
     .contact { text-align: center; padding: 160px 0 120px; position: relative; overflow: hidden; }
-    .contact h2 { font-size: clamp(56px, 13vw, 200px); line-height: .85; font-weight: 800; }
+    .contact h2 { font-size: clamp(48px, 10vw, 150px); line-height: .85; font-weight: 800; }
     .contact h2 .outline { color: transparent; -webkit-text-stroke: 1.5px var(--text); }
     .contact p { color: var(--muted); font-size: 19px; margin: 28px auto 40px; max-width: 52ch; }
     .contact .cta { justify-content: center; }
@@ -354,7 +354,7 @@
     @media (max-width: 980px) {
       .hero-bottom, .ai-grid { grid-template-columns: 1fr; }
       .bento { grid-template-columns: 1fr 1fr; }
-      .span-4, .span-3 { grid-column: span 2; } .span-2 { grid-column: span 1; }
+      .span-6, .span-4, .span-3 { grid-column: span 2; } .span-2 { grid-column: span 1; }
       .projects { grid-template-columns: 1fr; }
       .stack { grid-template-columns: 1fr 1fr; }
       .oss { grid-template-columns: 1fr 1fr; }
@@ -366,7 +366,7 @@
       nav a:not(.brand):not(.hire) { display: none; }
       section { padding: 80px 0; }
       .bento, .stack, .oss { grid-template-columns: 1fr; }
-      .span-4, .span-3, .span-2 { grid-column: span 1; }
+      .span-6, .span-4, .span-3, .span-2 { grid-column: span 1; }
       .tile { padding: 24px; }
       .proj .art { height: 280px; }
       .proj:has(.art-onda) .art { height: 330px; }
@@ -634,7 +634,7 @@
       <div class="tl-row reveal"><div class="when mono">SEP 2025 — FEB 2026</div><div><h3>Staff Software Engineer, iOS</h3><p>Built Rivet from scratch with AI; live in the US within 3 months.</p></div><div class="co"><img class="appicon sm" src="assets/logos/rivet.jpg" alt="Rivet logo" loading="lazy">MeantToBe</div></div>
       <div class="tl-row reveal"><div class="when mono">APR 2024 — AUG 2025</div><div><h3>Senior Software Engineer III</h3><p>Unified Ads &amp; Video SDK for JioTV and JioHotstar on iOS and tvOS; moved Storyboards to programmatic UI.</p></div><div class="co"><img class="appicon sm" src="assets/logos/jiotv.jpg" alt="JioTV logo" loading="lazy">Jio Platforms</div></div>
       <div class="tl-row reveal"><div class="when mono">AUG 2021 — APR 2024</div><div><h3>Senior Software Engineer II</h3><p>Fintech at scale: Split Payments and real-time transactions.</p></div><div class="co"><img class="appicon sm" src="assets/logos/paytm.jpg" alt="Paytm logo" loading="lazy">Paytm</div></div>
-      <div class="tl-row reveal"><div class="when mono">APR 2021 — AUG 2021</div><div><h3>Software Engineer</h3><p>Global payments fintech: Apple Pay and Wallet integration, anti-screenshot protection for financial data, and an architecture refactor.</p></div><a class="co" href="https://www.nium.com/" target="_blank" rel="noopener"><img class="appicon sm" src="assets/logos/nium.png" alt="Nium logo" loading="lazy">Nium ↗</a></div>
+      <div class="tl-row reveal"><div class="when mono">APR 2021 — AUG 2021</div><div><h3>Software Engineer</h3><p>Global payments fintech: Apple Pay and Wallet integration, anti-screenshot protection for financial data, and an architecture refactor.</p></div><a class="co" href="https://www.nium.com/" target="_blank" rel="noopener"><img class="appicon sm" src="assets/logos/nium.png" alt="Nium logo" style="background:#000" loading="lazy">Nium ↗</a></div>
       <div class="tl-row reveal"><div class="when mono">2019 — 2021</div><div><h3>iOS Developer</h3><p>Healthcare and fitness apps, plus the <a href="https://www.truemeds.in/" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">TrueMeds ↗</a> medicine delivery app (<a href="https://apps.apple.com/in/app/truemeds-medicine-health/id6742731113" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">App Store ↗</a>).</p></div><div class="co"><img class="appicon sm" src="assets/logos/truemeds.jpg" alt="TrueMeds logo" loading="lazy">Cinta · Simpli5</div></div>
       <div class="tl-row reveal"><div class="when mono">2017 — 2019</div><div><h3>Analyst, then Software Development Intern</h3><p>Here Solutions, Peppermint and Fyntune. B.E. in Electronics &amp; Telecommunication, Mumbai University (2016).</p></div><div class="co">Early days</div></div>
     </div>
