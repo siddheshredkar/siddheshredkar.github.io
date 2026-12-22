@@ -312,6 +312,33 @@
     @media (max-width: 980px) { .t-paytm { grid-template-columns: 1fr 1fr; } .rivet-flex { flex-wrap: wrap; } .t-rivet .big-num { text-align: left; } }
     @media (max-width: 640px) { .t-paytm { grid-template-columns: 1fr; } .proj .art { height: 320px !important; } }
 
+    /* Eras */
+    .eras { margin-top: 72px; }
+    .eras-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 32px; flex-wrap: wrap; margin-bottom: 28px; }
+    .eras-head h3 { font-size: clamp(30px, 3.6vw, 48px); line-height: 1; font-weight: 800; max-width: 16ch; }
+    .eras-head h3 em { font-style: normal; color: var(--lime); }
+    .eras-head p { color: var(--muted); font-size: 16px; max-width: 40ch; }
+    .eras-grid { display: grid; grid-template-columns: minmax(0,1fr) auto minmax(0,1fr); gap: 16px; align-items: stretch; }
+    .era { min-width: 0; border-radius: 28px; padding: 32px; border: 1px solid var(--line); background: var(--card); display: flex; flex-direction: column; transition: transform .35s cubic-bezier(.2,.8,.2,1); }
+    .era:hover { transform: translateY(-4px); }
+    .era-top { display: flex; justify-content: space-between; font-size: 12px; letter-spacing: .12em; text-transform: uppercase; opacity: .7; }
+    .era-big { font-size: clamp(44px, 5vw, 72px); line-height: .95; font-weight: 800; letter-spacing: -.045em; margin: 22px 0 22px; }
+    .era ul { list-style: none; display: grid; gap: 10px; margin-bottom: 26px; }
+    .era li { font-size: 15px; padding-left: 22px; position: relative; color: var(--muted); }
+    .era li b { color: var(--text); font-weight: 600; }
+    .era li::before { content: "→"; position: absolute; left: 0; color: var(--lime); }
+    .era-tag { margin-top: auto; align-self: flex-start; font-size: 12px; padding: 7px 12px; border-radius: 999px; border: 1px solid currentColor; }
+    .era-hand .era-big { color: transparent; -webkit-text-stroke: 1.5px var(--text); }
+    .era-ai { background: var(--text); color: #f4f2ed; border-color: var(--text); }
+    .era-ai .era-big { color: var(--lime); }
+    .era-ai li { color: #b9b6ae; }
+    .era-ai li b { color: #f4f2ed; }
+    .era-ai .era-tag { color: var(--lime); }
+    .era-arrow { align-self: center; font-size: 48px; color: var(--lime); font-weight: 800; }
+    .eras-foot { margin-top: 18px; font-size: 13px; color: var(--muted); text-align: center; }
+    @media (max-width: 860px) { .eras-grid { grid-template-columns: minmax(0,1fr); } .era-arrow { transform: rotate(90deg); justify-self: center; line-height: 1; } }
+    @media (max-width: 640px) { .era { padding: 24px; border-radius: 22px; } .era-big { font-size: 11vw; } }
+
     /* Onda art */
     .art-onda { background: linear-gradient(160deg, #f6e7d8 0%, #f2c9b4 55%, #8ccfc4 100%); }
     .onda-word { position: absolute; top: 28px; left: 30px; font-family: "Syne", sans-serif; font-weight: 800; font-size: 44px; color: #3b2219; letter-spacing: -.04em; line-height: .9; }
@@ -556,6 +583,38 @@
         <div class="bar"><i style="background:#ff5f57"></i><i style="background:#febc2e"></i><i style="background:#28c840"></i><span class="mono">~/rivet — claude</span></div>
         <pre id="term"></pre>
       </div>
+    </div>
+
+    <div class="eras reveal">
+      <div class="eras-head">
+        <h3 class="display">Built it by hand. <em>Now</em> I build it with AI.</h3>
+        <p>AI didn't make me an engineer. Six years of hand-written code did. AI just made me faster.</p>
+      </div>
+      <div class="eras-grid">
+        <div class="era era-hand">
+          <div class="era-top"><span class="mono">Before AI</span><span class="mono">2019 — 2025</span></div>
+          <div class="era-big display">Hand&#8209;coded</div>
+          <ul>
+            <li><b>Paytm:</b> Split Payments, real-time transactions, 40% faster search</li>
+            <li><b>Jio:</b> Ads &amp; Video SDK for iOS and tvOS (JioTV, JioHotstar)</li>
+            <li><b>Nium:</b> Apple Pay, Wallet and anti-screenshot security</li>
+            <li><b>TrueMeds:</b> medicine delivery app, built from the ground up</li>
+          </ul>
+          <span class="era-tag mono">Every line written by me</span>
+        </div>
+        <div class="era-arrow display" aria-hidden="true">→</div>
+        <div class="era era-ai">
+          <div class="era-top"><span class="mono">AI era</span><span class="mono">2025 — now</span></div>
+          <div class="era-big display">AI&#8209;native</div>
+          <ul>
+            <li><b>Rivet:</b> zero to the US App Store in 3 months, paired with Claude</li>
+            <li><b>Upstox:</b> US stocks, modular architecture, real-time alerts</li>
+            <li><b>Growing:</b> backend in Rust and the web, faster with AI</li>
+          </ul>
+          <span class="era-tag mono">Same standards, more speed</span>
+        </div>
+      </div>
+      <div class="eras-foot mono">Adaptive by nature: I learn the best tools of every era, and keep the fundamentals that don't change.</div>
     </div>
   </div>
 </section>
