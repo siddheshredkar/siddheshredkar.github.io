@@ -263,6 +263,16 @@
     @media (max-width: 980px) { .sides, .why { grid-template-columns: 1fr; } }
     @media (max-width: 640px) { .side { padding: 26px; border-radius: 22px; } }
 
+    .mini-head { margin-top: 56px; font-size: 13px; letter-spacing: .12em; text-transform: uppercase; color: var(--text); }
+    .mini-head span { color: var(--muted); text-transform: none; letter-spacing: 0; }
+    .mini { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-top: 18px; }
+    .mini-card { border: 1px solid var(--line); border-radius: 16px; padding: 18px 20px; background: var(--card); display: grid; gap: 4px; }
+    .mini-card .when { font-size: 11.5px; color: var(--muted); }
+    .mini-card b { font-size: 15px; font-weight: 600; line-height: 1.3; }
+    .mini-card span { font-size: 13.5px; color: var(--muted); }
+    @media (max-width: 980px) { .mini { grid-template-columns: 1fr 1fr; } }
+    @media (max-width: 640px) { .mini { grid-template-columns: 1fr; } }
+
     /* Onda art */
     .art-onda { background: linear-gradient(160deg, #f6e7d8 0%, #f2c9b4 55%, #8ccfc4 100%); }
     .onda-word { position: absolute; top: 28px; left: 30px; font-family: "Syne", sans-serif; font-weight: 800; font-size: 44px; color: #3b2219; letter-spacing: -.04em; line-height: .9; }
@@ -640,10 +650,15 @@
       <div class="tl-row reveal"><div class="when mono">APR 2021 — AUG 2021</div><div><h3>Software Engineer</h3><p>Global payments fintech: Apple Pay and Wallet, anti-screenshot protection, architecture refactor.</p></div><a class="co" href="https://www.nium.com/" target="_blank" rel="noopener" style="display:flex;align-items:center;gap:10px"><img class="appicon sm" src="assets/logos/nium.png" alt="Nium logo" loading="lazy" style="background:#000">Nium ↗</a></div>
       <div class="tl-row reveal"><div class="when mono">SEP 2020 — APR 2021</div><div><h3>Software Engineer</h3><p>Diet and workout tracking app with Bluetooth integration and OTP authentication.</p></div><div class="co">Cinta Medtech</div></div>
       <div class="tl-row reveal"><div class="when mono">JUL 2019 — AUG 2020</div><div><h3>iOS Developer</h3><p>Built and maintained the <a href="https://www.truemeds.in/" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">TrueMeds ↗</a> medicine delivery app for client Truemeds India (<a href="https://apps.apple.com/in/app/truemeds-medicine-health/id6742731113" target="_blank" rel="noopener" style="color:var(--lime);border-bottom:1px solid">App Store ↗</a>).</p></div><div class="co"><img class="appicon sm" src="assets/logos/truemeds.jpg" alt="TrueMeds logo" loading="lazy">Simpli5 Infotech LLP</div></div>
-      <div class="tl-row reveal"><div class="when mono">APR 2019 — JUN 2019</div><div><h3>Software Development Intern</h3><p>Internship.</p></div><div class="co">Fyntune Solution</div></div>
-      <div class="tl-row reveal"><div class="when mono">DEC 2018 — MAR 2019</div><div><h3>Software Development Intern</h3><p>Internship.</p></div><div class="co">Peppermint Pvt Ltd</div></div>
       <div class="tl-row reveal"><div class="when mono">SEP 2017 — NOV 2018</div><div><h3>Data Analyst</h3><p>Where my career in tech started.</p></div><div class="co">HERE Technologies</div></div>
-      <div class="tl-row reveal"><div class="when mono">2016</div><div><h3>B.E., Electronics &amp; Telecommunication</h3><p>Mumbai University. Also interned with the Reactor Design &amp; Development Group at BARC (Jun – Jul 2015).</p></div><div class="co">Education</div></div>
+    </div>
+
+    <div class="mini-head mono reveal">Internships &amp; education <span>· not counted in experience</span></div>
+    <div class="mini reveal">
+      <div class="mini-card"><div class="when mono">APR — JUN 2019</div><b>Software Development Intern</b><span>Fyntune Solution</span></div>
+      <div class="mini-card"><div class="when mono">DEC 2018 — MAR 2019</div><b>Software Development Intern</b><span>Peppermint Pvt Ltd</span></div>
+      <div class="mini-card"><div class="when mono">JUN — JUL 2015</div><b>Intern, Reactor Design &amp; Development Group</b><span>Bhabha Atomic Research Centre (BARC)</span></div>
+      <div class="mini-card"><div class="when mono">2016</div><b>B.E., Electronics &amp; Telecommunication</b><span>Mumbai University</span></div>
     </div>
 
     <div class="oss reveal">
