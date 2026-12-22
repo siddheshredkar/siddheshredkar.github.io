@@ -273,6 +273,23 @@
     @media (max-width: 980px) { .mini { grid-template-columns: 1fr 1fr; } }
     @media (max-width: 640px) { .mini { grid-template-columns: 1fr; } }
 
+    .note { margin-top: 32px; display: grid; grid-template-columns: auto 1fr; gap: 40px; align-items: center; background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px 32px; }
+    .note-stats { display: flex; gap: 28px; }
+    .note-stats b { display: block; font-size: 24px; line-height: 1; letter-spacing: -.02em; }
+    .note-stats span { font-size: 13px; color: var(--muted); }
+    .note p { color: var(--muted); font-size: 15.5px; }
+    .note p b { color: var(--text); }
+    .approach { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-top: 48px; }
+    .ap { background: var(--card); border: 1px solid var(--line); border-radius: 22px; padding: 28px; transition: transform .3s, border-color .3s; }
+    .ap:hover { transform: translateY(-3px); border-color: var(--text); }
+    .ap-n { font-size: 13px; color: var(--lime); margin-bottom: 14px; }
+    .ap h3 { font-family: "Syne", sans-serif; font-size: 22px; letter-spacing: -.02em; margin-bottom: 8px; }
+    .ap p { color: var(--muted); font-size: 15px; }
+    .ap-dark { background: var(--text); border-color: var(--text); color: #f4f2ed; }
+    .ap-dark p { color: #b9b6ae; }
+    @media (max-width: 980px) { .approach { grid-template-columns: 1fr 1fr; } .note { grid-template-columns: 1fr; gap: 20px; } }
+    @media (max-width: 640px) { .approach { grid-template-columns: 1fr; } .note { padding: 22px; } .note-stats { gap: 18px; flex-wrap: wrap; } }
+
     /* Onda art */
     .art-onda { background: linear-gradient(160deg, #f6e7d8 0%, #f2c9b4 55%, #8ccfc4 100%); }
     .onda-word { position: absolute; top: 28px; left: 30px; font-family: "Syne", sans-serif; font-weight: 800; font-size: 44px; color: #3b2219; letter-spacing: -.04em; line-height: .9; }
@@ -409,7 +426,7 @@
   <a href="#ai">How I build</a>
   <a href="#work">Professional</a>
   <a href="#projects">Built by me</a>
-  <a href="#stack">Stack</a>
+  <a href="#approach">Working with me</a>
   <a href="https://linkedin.com/in/siddhesh-redkar" target="_blank" rel="noopener">LinkedIn</a>
   <a href="#contact" class="hire">Hire me</a>
 </nav>
@@ -641,6 +658,14 @@
     <div class="reveal">
       <div class="eyebrow mono">05 — Experience</div>
       <h2 class="title display">The road <em>so far</em>.</h2>
+      <div class="note">
+        <div class="note-stats">
+          <div><b class="display">2 yrs 9 mos</b><span>at Paytm</span></div>
+          <div><b class="display">1 yr 5 mos</b><span>at Jio Platforms</span></div>
+          <div><b class="display">Now</b><span>at Upstox</span></div>
+        </div>
+        <p><b>About the shorter stints:</b> a few of my roles were fixed-term contracts, and one move was for family reasons. Every time, I delivered what I was brought in for, handed over properly and left on good terms. Those teams still know me for my work and support me today. References are available on request.</p>
+      </div>
     </div>
     <div class="tl">
       <div class="tl-row reveal"><div class="when mono">FEB 2026 — NOW</div><div><h3>Senior Software Engineer</h3><p>US stocks: P&amp;L, Build Up, price alerts, notifications and deep-linked trading journeys. Modular architecture and Rust APIs.</p></div><div class="co"><img class="appicon sm" src="assets/logos/upstox.jpg" alt="Upstox logo" loading="lazy">Upstox</div></div>
@@ -669,11 +694,29 @@
   </div>
 </section>
 
+<section id="approach" style="padding-top:40px">
+  <div class="wrap">
+    <div class="reveal">
+      <div class="eyebrow mono">06 — Working with me</div>
+      <h2 class="title display">Serious about the work. <em>Creative</em> about the product.</h2>
+      <p class="sub">I'm looking for a strong product with a real idea behind it, and a team where engineers sit at the table with product and design.</p>
+    </div>
+    <div class="approach">
+      <div class="ap reveal"><div class="ap-n mono">01</div><h3>Product partner</h3><p>I work closely with product managers: I question the why, bring ideas to the table and help shape the roadmap, not just the tickets.</p></div>
+      <div class="ap reveal"><div class="ap-n mono">02</div><h3>Customer first</h3><p>I care about how a feature feels in the customer's hand. Smooth, fast and reliable is the bar, from the first tap to the last screen.</p></div>
+      <div class="ap reveal"><div class="ap-n mono">03</div><h3>Business mindset</h3><p>Running my own brands taught me costs, customers and growth. I want to know how the product makes money and how my work moves that.</p></div>
+      <div class="ap reveal"><div class="ap-n mono">04</div><h3>Full-stack, AI-powered</h3><p>An iOS specialist at the core. With AI, I move across backend and web to ship complete features end to end.</p></div>
+      <div class="ap reveal"><div class="ap-n mono">05</div><h3>Always learning</h3><p>New stack, new domain, new tool: I pick things up fast and I'm happy to learn whatever the product needs.</p></div>
+      <div class="ap ap-dark reveal"><div class="ap-n mono">→</div><h3>What I'm looking for</h3><p>Full-stack or senior iOS roles on a product with ambition, where I can own outcomes, grow the business and build something customers love.</p><a class="visit mono" href="#contact" style="background:var(--lime)">Let's talk ↓</a></div>
+    </div>
+  </div>
+</section>
+
 <section class="contact" id="contact">
   <div class="blob b1" style="top:20%;right:10%"></div><div class="blob b2" style="bottom:0;left:10%"></div>
   <div class="wrap" style="position:relative;z-index:1">
     <div class="reveal">
-      <div class="eyebrow mono" style="justify-content:center">06 — Contact</div>
+      <div class="eyebrow mono" style="justify-content:center">07 — Contact</div>
       <h2 class="display">Let's build<br><span class="outline">something.</span></h2>
       <p>I'm open to <b style="color:var(--text)">full-stack</b> roles and <b style="color:var(--text)">senior iOS</b> positions, plus the occasional freelance build. I usually reply within a day.</p>
       <a class="mail" href="mailto:siddheshredkar104@gmail.com">siddheshredkar104@gmail.com</a>
