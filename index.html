@@ -14,7 +14,7 @@
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='24' fill='%23ff4d00'/><text x='50' y='67' font-size='50' font-family='Helvetica,Arial' font-weight='800' text-anchor='middle' fill='white'>S</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@600;700;800&family=Bricolage+Grotesque:opsz,wght@12..96,800&family=Instrument+Serif:ital@1&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
   <style>
     :root {
       --bg: #f4f2ed;
@@ -220,11 +220,23 @@
     .shipped a:hover { transform: translateY(-6px) rotate(-6deg) scale(1.08); }
     .shipped .appicon { width: 56px; height: 56px; border-radius: 14px; box-shadow: 0 8px 20px -10px rgba(0,0,0,.35); }
     .tl-row .co { display: flex; align-items: center; justify-content: flex-end; gap: 10px; }
-    .onda-logo { position: absolute; top: 30px; left: 30px; width: 150px; }
     .art-uff { background: #fdf7ef !important; }
     .uff-logo { width: 78%; max-width: 380px; transition: transform .5s cubic-bezier(.2,.8,.2,1); }
     .proj:hover .uff-logo { transform: rotate(-4deg) scale(1.05); }
 
+    .art-onda { background: #f7efe2 !important; display: block !important; color: #221813; }
+    .onda-logo { position: absolute; top: 24px; left: 28px; width: 104px; }
+    .onda-hero { position: absolute; left: 28px; right: 28px; bottom: 26px; }
+    .onda-tag { display: inline-block; font: 800 10.5px/1 "Inter", sans-serif; letter-spacing: .12em; text-transform: uppercase; background: #f6c85f; border: 2px solid #221813; border-radius: 999px; padding: 6px 11px; box-shadow: 2px 2px 0 #221813; transform: rotate(-1.5deg); }
+    .onda-h { font-family: "Bricolage Grotesque", "Syne", sans-serif; font-weight: 800; font-size: 50px; line-height: .9; letter-spacing: -.045em; margin: 14px 0 16px; }
+    .onda-h em { font-family: "Instrument Serif", Georgia, serif; font-style: italic; font-weight: 400; color: #c2512f; letter-spacing: -.02em; font-size: 1.08em; }
+    .onda-btns { display: flex; gap: 10px; flex-wrap: wrap; }
+    .ob { font: 700 13px/1 "Inter", sans-serif; padding: 10px 16px; border-radius: 999px; border: 2px solid #221813; box-shadow: 3px 3px 0 #221813; transition: transform .2s, box-shadow .2s; }
+    .ob-red { background: #c2512f; color: #fffaf2; }
+    .ob-yel { background: #f6c85f; color: #221813; }
+    .proj:hover .ob { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 #221813; }
+    .onda-badge { position: absolute; top: 22px; right: 24px; width: 84px; height: 84px; border-radius: 50%; background: #f3b9c6; border: 2px solid #221813; display: grid; place-items: center; text-align: center; font: 800 11px/1.05 "Inter", sans-serif; letter-spacing: .08em; color: #221813; animation: spin 16s linear infinite; }
+    .proj:has(.art-onda) .art { height: 340px; }
     /* Onda art */
     .art-onda { background: linear-gradient(160deg, #f6e7d8 0%, #f2c9b4 55%, #8ccfc4 100%); }
     .onda-word { position: absolute; top: 28px; left: 30px; font-family: "Syne", sans-serif; font-weight: 800; font-size: 44px; color: #3b2219; letter-spacing: -.04em; line-height: .9; }
@@ -331,6 +343,9 @@
       .span-4, .span-3, .span-2 { grid-column: span 1; }
       .tile { padding: 24px; }
       .proj .art { height: 280px; }
+      .proj:has(.art-onda) .art { height: 330px; }
+      .onda-h { font-size: 42px; }
+      .onda-badge { width: 70px; height: 70px; font-size: 9.5px; }
       .dash { width: 210px; right: 16px; bottom: 16px; }
       .onda-word { font-size: 36px; left: 20px; top: 20px; }
       .uff-word { font-size: 72px; }
@@ -502,13 +517,12 @@
       <article class="proj reveal">
         <div class="art art-onda">
           <img class="onda-logo" src="assets/logos/onda-wordmark.png" alt="Onda Gelato &amp; Coffee logo">
-          <svg class="onda-waves" viewBox="0 0 600 120" preserveAspectRatio="none"><path d="M0 60 Q75 20 150 60 T300 60 T450 60 T600 60 V120 H0Z" fill="#5fb3a6" opacity=".55"/><path d="M0 80 Q75 45 150 80 T300 80 T450 80 T600 80 V120 H0Z" fill="#3b2219" opacity=".85"/></svg>
-          <div class="dash">
-            <div class="dh"><span>Today's sales</span><span>● Live</span></div>
-            <div class="bars"><i style="height:40%;animation-delay:.05s"></i><i style="height:65%;animation-delay:.1s"></i><i style="height:50%;animation-delay:.15s"></i><i style="height:85%;animation-delay:.2s"></i><i style="height:70%;animation-delay:.25s"></i><i style="height:95%;animation-delay:.3s"></i><i style="height:60%;animation-delay:.35s"></i></div>
-            <div class="row"><span>Pistachio gelato</span><b>Top seller</b></div>
-            <div class="row"><span>Cold brew</span><b>#2</b></div>
+          <div class="onda-hero">
+            <span class="onda-tag">● Small-batch gelato &amp; specialty coffee</span>
+            <div class="onda-h">scoop it.<br>sip it.<br><em>love it.</em></div>
+            <div class="onda-btns"><span class="ob ob-red">See the menu →</span><span class="ob ob-yel">Order ahead →</span></div>
           </div>
+          <div class="onda-badge">MADE<br>FRESH<br>DAILY</div>
         </div>
         <div class="info">
           <h3>Onda Gelato &amp; Coffee</h3>
