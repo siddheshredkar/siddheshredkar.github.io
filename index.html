@@ -292,6 +292,25 @@
 
     .ctag { display: inline-block; vertical-align: middle; margin-left: 8px; font-size: 10.5px; font-weight: 500; letter-spacing: .1em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; border: 1px solid var(--line); color: var(--muted); background: var(--bg); }
 
+    .rivet-flex { flex-wrap: nowrap; }
+    .rivet-flex > div:first-child { flex: 1 1 auto; min-width: 0; }
+    .t-rivet .big-num { font-size: clamp(72px, 8vw, 120px); flex: none; text-align: right; }
+    .t-rivet .big-num small { font-size: 15px; letter-spacing: 0; font-family: "JetBrains Mono", monospace; font-weight: 500; margin-top: 8px; }
+    .t-rust { background: var(--text); color: #f4f2ed; border-color: var(--text); }
+    .t-rust .co { color: #9d9a92; }
+    .t-rust p { color: #b9b6ae !important; }
+    .t-rust .chip { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.16); color: #e8e6e0; }
+    .rust-word { font-size: clamp(64px, 7vw, 104px); line-height: .85; font-weight: 800; letter-spacing: -.05em; margin: 26px 0 18px; color: var(--lime); }
+    .rust-word span { display: block; color: transparent; -webkit-text-stroke: 1.5px #f4f2ed; }
+    .t-paytm { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1.3fr; gap: 32px; align-items: center; }
+    .t-paytm h3 { font-size: clamp(26px, 2.6vw, 34px); }
+    .t-paytm .big-num { font-size: clamp(56px, 6vw, 80px) !important; }
+    .btn-row { display: flex; gap: 8px; flex-wrap: wrap; }
+    .btn-row .visit { margin-top: 16px; }
+    .proj .art { height: 340px !important; }
+    @media (max-width: 980px) { .t-paytm { grid-template-columns: 1fr 1fr; } .rivet-flex { flex-wrap: wrap; } .t-rivet .big-num { text-align: left; } }
+    @media (max-width: 640px) { .t-paytm { grid-template-columns: 1fr; } .proj .art { height: 320px !important; } }
+
     /* Onda art */
     .art-onda { background: linear-gradient(160deg, #f6e7d8 0%, #f2c9b4 55%, #8ccfc4 100%); }
     .onda-word { position: absolute; top: 28px; left: 30px; font-family: "Syne", sans-serif; font-weight: 800; font-size: 44px; color: #3b2219; letter-spacing: -.04em; line-height: .9; }
@@ -561,10 +580,10 @@
         </div>
         <div class="chips"><span class="chip">SwiftUI</span><span class="chip">LiveKit voice + chat</span><span class="chip">Yoti ID verification</span><span class="chip">MVVM-C</span><span class="chip">Clean Architecture</span><span class="chip">Built with Claude</span></div>
       </article>
-      <article class="tile t-mini span-2 reveal">
+      <article class="tile t-mini t-rust span-2 reveal">
         <div class="tile-head"><img class="appicon" src="assets/logos/upstox.jpg" alt="Upstox logo" loading="lazy"><div class="co mono">Upstox · Backend</div></div>
-        <h3>Rust APIs</h3>
-        <p>I work across the stack, writing backend services in Rust alongside the mobile apps.</p>
+        <div class="rust-word display">Rust<span>APIs</span></div>
+        <p>Beyond the app: I write backend services in Rust alongside the mobile team.</p>
         <div class="chips"><span class="chip">Rust</span><span class="chip">REST</span><span class="chip">Low latency</span></div>
       </article>
       <article class="tile t-upstox span-3 reveal">
@@ -584,16 +603,17 @@
         <p>A reusable iOS and tvOS SDK with HLS playback on AVPlayer and VAST/VMAP ad workflows. I tuned startup latency and stability for millions of viewers.</p>
         <div class="chips"><span class="chip">AVFoundation</span><span class="chip">HLS</span><span class="chip">tvOS</span><span class="chip">VAST / VMAP</span></div>
       </article>
-      <article class="tile span-6 reveal" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:28px;align-items:center">
+      <article class="tile span-6 t-paytm reveal">
         <div>
           <div class="tile-head"><img class="appicon" src="assets/logos/paytm.jpg" alt="Paytm logo" loading="lazy"><div class="co mono">Paytm · Senior Software Engineer</div></div>
-          <h3 style="margin-bottom:0">High-volume payments</h3>
+          <h3 style="margin-bottom:0">High-volume payments at scale</h3>
         </div>
         <div><div class="big-num" style="font-size:72px;color:var(--lime)">40%</div><p>faster transaction search with dynamic filtering</p></div>
         <div><div class="big-num" style="font-size:72px;color:var(--lime)">30%</div><p>fewer support issues after stability work</p></div>
         <div><p>Built chat-based Split Payments and event-driven real-time transaction updates.</p>
+          <div class="btn-row">
           <a class="visit mono" href="https://apps.apple.com/us/app/paytm-secure-upi-payments/id473941634" target="_blank" rel="noopener">App Store ↗</a>
-          <a class="visit mono" href="https://paytm.com/" target="_blank" rel="noopener" style="margin-left:6px;background:transparent;color:var(--text);border:1px solid var(--line)">paytm.com ↗</a></div>
+          <a class="visit mono" href="https://paytm.com/" target="_blank" rel="noopener" style="background:transparent;color:var(--text);border:1px solid var(--line)">paytm.com ↗</a></div></div>
       </article>
     </div>
   </div>
@@ -712,6 +732,7 @@
       <div class="mini-card"><div class="when mono">2016</div><b>B.E., Electronics &amp; Telecommunication</b><span>Mumbai University</span></div>
     </div>
 
+    <div class="mini-head mono reveal">Open source <span>· small iOS libraries &amp; experiments</span></div>
     <div class="oss reveal">
       <a class="repo" href="https://github.com/siddheshredkar/HorizontalMeterPicker" target="_blank" rel="noopener"><h4>HorizontalMeterPicker</h4><p>Ruler-style value picker for iOS</p></a>
       <a class="repo" href="https://github.com/siddheshredkar/SRVideoPlayer" target="_blank" rel="noopener"><h4>SRVideoPlayer</h4><p>Custom AVFoundation player</p></a>
