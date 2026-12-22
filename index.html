@@ -237,6 +237,32 @@
     .proj:hover .ob { transform: translate(-2px,-2px); box-shadow: 5px 5px 0 #221813; }
     .onda-badge { position: absolute; top: 22px; right: 24px; width: 84px; height: 84px; border-radius: 50%; background: #f3b9c6; border: 2px solid #221813; display: grid; place-items: center; text-align: center; font: 800 11px/1.05 "Inter", sans-serif; letter-spacing: .08em; color: #221813; animation: spin 16s linear infinite; }
     .proj:has(.art-onda) .art { height: 340px; }
+    /* Two sides */
+    .sides { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .side { display: flex; flex-direction: column; background: var(--card); border: 1px solid var(--line); border-radius: 28px; padding: 36px; transition: transform .35s cubic-bezier(.2,.8,.2,1), border-color .3s; }
+    .side:hover { transform: translateY(-4px); border-color: var(--text); }
+    .side-own { background: var(--text); color: #f4f2ed; border-color: var(--text); }
+    .side-own p { color: #b9b6ae !important; }
+    .side-k { font-size: 12px; letter-spacing: .16em; text-transform: uppercase; color: var(--lime); }
+    .side h3 { font-size: clamp(32px, 4vw, 52px); line-height: 1; margin: 14px 0 16px; font-weight: 800; }
+    .side p { color: var(--muted); font-size: 16px; max-width: 46ch; }
+    .side-tags { display: flex; flex-wrap: wrap; gap: 8px; margin: 22px 0 26px; }
+    .side-tags span { font-size: 12.5px; padding: 5px 11px; border-radius: 999px; border: 1px solid currentColor; opacity: .75; }
+    .side-go { margin-top: auto; font-size: 13px; font-weight: 700; }
+    .process { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 28px; font-size: 13px; }
+    .process span { padding: 7px 14px; border-radius: 999px; background: var(--card); border: 1px solid var(--line); }
+    .process span:last-child { background: var(--lime); color: #fff; border-color: var(--lime); }
+    .process i { font-style: normal; color: var(--muted); }
+    .owned { display: inline-block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--lime); margin-bottom: 10px; }
+    .why { margin-top: 56px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; align-items: center; border-top: 1px solid var(--line); padding-top: 48px; }
+    .why-q { font-size: clamp(26px, 3.2vw, 40px); line-height: 1.1; font-weight: 800; }
+    .why-q em { font-style: normal; color: var(--lime); }
+    .why-pts { display: grid; gap: 18px; }
+    .why-pts b { font-size: 16px; }
+    .why-pts p { color: var(--muted); font-size: 15px; }
+    @media (max-width: 980px) { .sides, .why { grid-template-columns: 1fr; } }
+    @media (max-width: 640px) { .side { padding: 26px; border-radius: 22px; } }
+
     /* Onda art */
     .art-onda { background: linear-gradient(160deg, #f6e7d8 0%, #f2c9b4 55%, #8ccfc4 100%); }
     .onda-word { position: absolute; top: 28px; left: 30px; font-family: "Syne", sans-serif; font-weight: 800; font-size: 44px; color: #3b2219; letter-spacing: -.04em; line-height: .9; }
@@ -368,8 +394,8 @@
 <nav>
   <a href="#" class="brand">siddhesh<span class="lime">.</span></a>
   <a href="#ai">How I build</a>
-  <a href="#work">Work</a>
-  <a href="#projects">Projects</a>
+  <a href="#work">Professional</a>
+  <a href="#projects">Built by me</a>
   <a href="#stack">Stack</a>
   <a href="https://linkedin.com/in/siddhesh-redkar" target="_blank" rel="noopener">LinkedIn</a>
   <a href="#contact" class="hire">Hire me</a>
@@ -388,7 +414,7 @@
     <div class="hero-bottom">
       <div>
         <p class="lead">I'm <b>Siddhesh Redkar</b>. I ship <span class="rotator mono" id="rotator">iOS apps</span><br><br>
-          I have 9+ years of experience in tech, across <b>Swift, Rust, Compose Multiplatform and the web</b>. I'm an AI-native builder who took an app <b>from zero to the US App Store in 3 months</b>, and I build my own brands end to end on the side.</p>
+          I have 9+ years of experience in tech, across <b>Swift, Rust, Compose Multiplatform and the web</b>. <b>At work</b>, I'm a senior iOS engineer shipping apps used by millions. <b>On my own</b>, I'm a product builder who takes ideas from brand to launch.</p>
         <div class="cta">
           <a class="btn btn-lime" href="mailto:siddheshredkar104@gmail.com?subject=Let's%20work%20together">Let's talk →</a>
           <a class="btn btn-line" href="#work">See the work</a>
@@ -425,6 +451,27 @@
   </div>
 </div>
 
+<section id="sides" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="sides reveal">
+      <a class="side" href="#work">
+        <div class="side-k mono">At work</div>
+        <h3 class="display">Senior iOS Engineer</h3>
+        <p>Nine years on product teams at Upstox, Jio, Paytm and more. I build reliable, scalable apps used by millions, and I'm trusted with architecture, mentoring and releases.</p>
+        <div class="side-tags"><span>Swift</span><span>Architecture</span><span>Scale</span><span>Team player</span></div>
+        <span class="side-go mono">See professional work ↓</span>
+      </a>
+      <a class="side side-own" href="#projects">
+        <div class="side-k mono">On my own</div>
+        <h3 class="display">Product Builder</h3>
+        <p>I create products from scratch because I want to understand the whole thing: the customer, the brand, the design, the code and the launch, not just my ticket.</p>
+        <div class="side-tags"><span>Product thinking</span><span>Branding</span><span>Design</span><span>Full-stack</span><span>Ship</span></div>
+        <span class="side-go mono">See what I've built ↓</span>
+      </a>
+    </div>
+  </div>
+</section>
+
 <section id="ai">
   <div class="wrap">
     <div class="reveal">
@@ -450,8 +497,9 @@
 <section id="work" style="padding-top:40px">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow mono">02 — Selected work</div>
-      <h2 class="title display">Products used by <em>millions</em>.</h2>
+      <div class="eyebrow mono">02 — Professional work</div>
+      <h2 class="title display">iOS engineering <em>at scale</em>.</h2>
+      <p class="sub">My day job. These are products I helped build as part of the engineering teams at Upstox, MeantToBe, Jio and Paytm, used by millions of people.</p>
     </div>
     <div class="bento">
       <article class="tile t-rivet span-4 reveal">
@@ -509,9 +557,12 @@
 <section id="projects">
   <div class="wrap">
     <div class="reveal">
-      <div class="eyebrow mono">03 — Side projects</div>
-      <h2 class="title display">From logo to <em>billing</em>. All me.</h2>
-      <p class="sub">Real food brands I planned, designed and built solo: brand identity, website and the software that runs the counter.</p>
+      <div class="eyebrow mono">03 — Built by me</div>
+      <h2 class="title display">My own products. <em>Idea to launch.</em></h2>
+      <p class="sub">No company, no brief, no team. I start with an idea and take it all the way to a live product. It's how I keep learning what makes a product work, beyond the code.</p>
+      <div class="process mono">
+        <span>Idea</span><i>→</i><span>Plan</span><i>→</i><span>Brand</span><i>→</i><span>Design</span><i>→</i><span>Build</span><i>→</i><span>Ship</span><i>→</i><span>Run</span>
+      </div>
     </div>
     <div class="projects">
       <article class="proj reveal">
@@ -525,6 +576,7 @@
           <div class="onda-badge">MADE<br>FRESH<br>DAILY</div>
         </div>
         <div class="info">
+          <div class="owned mono">Solo · owned end to end</div>
           <h3>Onda Gelato &amp; Coffee</h3>
           <p>A gelato and coffee brand I took from plan to launch: the identity, the website, and a custom billing dashboard for the counter.</p>
           <div class="roles"><span>Planning</span><span>Brand design</span><span>Website</span><span>Billing dashboard</span><span>Full-stack</span></div>
@@ -536,12 +588,21 @@
           <img class="uff-logo" src="assets/logos/uffwaffle.webp" alt="Uff Waffle logo">
         </div>
         <div class="info">
+          <div class="owned mono">Solo · owned end to end</div>
           <h3>Uff Waffle</h3>
           <p>A playful waffle brand created from scratch: name, logo, colours, packaging feel and digital presence, all designed and built by me.</p>
           <div class="roles"><span>Naming</span><span>Branding</span><span>Visual identity</span><span>Design</span><span>Web</span></div>
           <a class="visit mono" href="https://uffwaffle.com/" target="_blank" rel="noopener">uffwaffle.com ↗</a>
         </div>
       </article>
+    </div>
+    <div class="why reveal">
+      <div class="why-q display">"I don't just write the code. I want to know <em>why</em> it's built, who it's for, and how it wins."</div>
+      <div class="why-pts">
+        <div><b>Product mindset</b><p>I think about users, business and launch, not just tickets.</p></div>
+        <div><b>Design sense</b><p>I've built brands and UI from scratch, so I care about how things look and feel.</p></div>
+        <div><b>I finish things</b><p>Not prototypes: both products are live, with real brands and websites.</p></div>
+      </div>
     </div>
   </div>
 </section>
