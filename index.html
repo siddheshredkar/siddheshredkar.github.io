@@ -340,6 +340,26 @@
     @media (max-width: 860px) { .eras-grid { grid-template-columns: minmax(0,1fr); } .era-arrow { transform: rotate(90deg); justify-self: center; line-height: 1; } }
     @media (max-width: 640px) { .era { padding: 24px; border-radius: 22px; } .era-big { font-size: 11vw; } }
 
+    /* Business builder */
+    .profit { margin-left: 8px; color: #16a34a; letter-spacing: .06em; }
+    .biz { margin-top: 56px; border: 1px solid var(--line); border-radius: 28px; background: var(--card); padding: 40px; }
+    .biz-head h3 { font-size: clamp(28px, 3.6vw, 46px); line-height: 1.02; font-weight: 800; max-width: 20ch; }
+    .biz-head h3 em { font-style: normal; color: var(--lime); }
+    .biz-head p { color: var(--muted); font-size: 16px; max-width: 60ch; margin-top: 14px; }
+    .biz-grid { display: grid; grid-template-columns: repeat(6, minmax(0,1fr)); gap: 12px; margin-top: 32px; }
+    .biz-step { border: 1px solid var(--line); border-radius: 18px; padding: 18px; background: var(--bg); }
+    .biz-step span { font-size: 12px; color: var(--lime); }
+    .biz-step b { display: block; font-size: 15.5px; margin: 8px 0 4px; }
+    .biz-step p { font-size: 13.5px; color: var(--muted); }
+    .biz-win { background: var(--text); border-color: var(--text); color: #f4f2ed; }
+    .biz-win span { color: #16a34a; }
+    .biz-win p { color: #b9b6ae; }
+    .biz-open { display: flex; justify-content: space-between; align-items: center; gap: 24px; flex-wrap: wrap; margin-top: 28px; padding-top: 24px; border-top: 1px dashed var(--line); }
+    .biz-open b { font-size: 16px; }
+    .biz-open p { color: var(--muted); font-size: 14.5px; max-width: 62ch; margin-top: 4px; }
+    @media (max-width: 980px) { .biz-grid { grid-template-columns: repeat(3, minmax(0,1fr)); } }
+    @media (max-width: 640px) { .biz { padding: 24px; border-radius: 22px; } .biz-grid { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+
     /* Onda art */
     .art-onda { background: linear-gradient(160deg, #f6e7d8 0%, #f2c9b4 55%, #8ccfc4 100%); }
     .onda-word { position: absolute; top: 28px; left: 30px; font-family: "Syne", sans-serif; font-weight: 800; font-size: 44px; color: #3b2219; letter-spacing: -.04em; line-height: .9; }
@@ -703,10 +723,10 @@
           <div class="onda-badge">MADE<br>FRESH<br>DAILY</div>
         </div>
         <div class="info">
-          <div class="owned mono">Solo · owned end to end</div>
+          <div class="owned mono">Founder · owned end to end <span class="profit">● Live &amp; profitable</span></div>
           <h3>Onda Gelato &amp; Coffee</h3>
-          <p>A gelato and coffee brand I took from plan to launch: the identity, the website, and a custom billing dashboard for the counter.</p>
-          <div class="roles"><span>Planning</span><span>Brand design</span><span>Website</span><span>Billing dashboard</span><span>Backend</span><span>Built with AI</span></div>
+          <p>A gelato and coffee café I built and run myself, end to end: I chose the location and the interiors, created the brand, built the website and billing system, and run the marketing. It's open, serving customers and making a profit.</p>
+          <div class="roles"><span>Location</span><span>Interiors</span><span>Brand</span><span>Website</span><span>Billing system</span><span>Marketing</span><span>Operations</span></div>
           <a class="visit mono" href="https://ondagelatocoffee.com/" target="_blank" rel="noopener">ondagelatocoffee.com ↗</a>
         </div>
       </article>
@@ -723,12 +743,32 @@
         </div>
       </article>
     </div>
+    <div class="biz reveal">
+      <div class="biz-head">
+        <div class="eyebrow mono" style="margin-bottom:10px">Beyond code</div>
+        <h3 class="display">I don't just build apps. <em>I build businesses.</em></h3>
+        <p>Onda is a real café that I took from an empty space to a profitable business. Every decision was mine, which is exactly the ownership I bring to a product team.</p>
+      </div>
+      <div class="biz-grid">
+        <div class="biz-step"><span class="mono">01</span><b>Location</b><p>Scouted and chose the site for footfall and the right neighbourhood.</p></div>
+        <div class="biz-step"><span class="mono">02</span><b>Interiors &amp; experience</b><p>Designed the space and the customer experience at the counter.</p></div>
+        <div class="biz-step"><span class="mono">03</span><b>Brand</b><p>Name, logo, colours and voice, from scratch.</p></div>
+        <div class="biz-step"><span class="mono">04</span><b>Tech</b><p>Website, ordering and a custom billing dashboard, built with AI.</p></div>
+        <div class="biz-step"><span class="mono">05</span><b>Marketing</b><p>Launch, local marketing and repeat customers.</p></div>
+        <div class="biz-step biz-win"><span class="mono">✓</span><b>Profitable</b><p>Open, serving customers and making money.</p></div>
+      </div>
+      <div class="biz-open">
+        <div><b>Open to conversations</b><p>Brand building, franchise expansion of Onda, or investing in it. My main focus is still engineering roles, but I'm happy to talk.</p></div>
+        <a class="btn btn-line" href="mailto:siddheshredkar104@gmail.com?subject=Business%20opportunity%20-%20Onda">Talk business →</a>
+      </div>
+    </div>
+
     <div class="why reveal">
       <div class="why-q display">"I don't just write the code. I want to know <em>why</em> it's built, who it's for, and how it wins."</div>
       <div class="why-pts">
         <div><b>Product mindset</b><p>I think about users, business and launch, not just tickets.</p></div>
         <div><b>Design sense</b><p>I've built brands and UI from scratch, so I care about how things look and feel.</p></div>
-        <div><b>I finish things</b><p>Not prototypes: both products are live, with real brands and websites.</p></div>
+        <div><b>I finish things</b><p>Not prototypes: both brands are live, and Onda is a profitable business.</p></div>
       </div>
     </div>
   </div>
